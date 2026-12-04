@@ -37,7 +37,7 @@ Related projects: [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevi
 
 ## IMPERIAL Core ecosystem context
 
-<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"><img src="assets/imperial-core-emblem.webp" alt="IMPERIAL Core — crowned globe emblem" width="240"></a></p>
+<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"><img src="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/imperial-core-diamond-20261116.jpg" alt="IMPERIAL Core — approved diamond artwork" width="240"></a></p>
 
 **Engineering with Evidence.**
 
@@ -51,8 +51,9 @@ Founder • Owner • CEO of IMPERIAL Core
 
 - **[Founder identity — Alexander Romaskevich](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/)** — multilingual personal website (language variants remain on the website).
 - **[IMPERIAL Core — ecosystem website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/)** — multilingual company/project presentation, architecture and verifiable engineering context.
+- **[IMPERIAL Core — corporate showcase](https://imperialcore.netlify.app/)** — founder and public repository overview.
 
-Both URLs are hosted on GitHub Pages, with 10 indexable language versions, sitemap files and per-language canonical/hreflang metadata. Search Console ownership and actual Google indexing must be verified separately.
+The two multilingual sites above are hosted on GitHub Pages, with 10 indexable language versions, sitemap files and per-language canonical/hreflang metadata. Search Console ownership and actual Google indexing must be verified separately.
 
 **[Google Founder Recognition — SEO audit, exact Search Console URLs and ownership status](docs/GOOGLE_FOUNDER_RECOGNITION_20261026.md)** · 26 October 2026. Indexing and GSC verification are not yet independently confirmed.
 
