@@ -120,3 +120,7 @@ This public repository is listed in the [founder-maintained IMPERIAL Core engine
 - [Original source provenance checker](tools/verify_founder_provenance.py) — checks founder attribution, license/author anchors and new first-party code paths without rewriting Git history or relabeling upstream code.
 
 The architecture preserves HANTER, the federated Multi-Orchestrator Architecture (including ASTRA), ORION, VELION (MAX as a mode), AI Passport, Enterprise Skills, Guardian Core, Approval Gateway, ProofGraph, Audit Ledger, Owner Kill Switch, Public/Private Boundary and CRYPTO IMPERIAL Ecosystem Boundary. IMPERIUM remains a long-term architectural digital currency envisioned for AI agents worldwide; no present global adoption, exchange listing or legal tender status is claimed.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
