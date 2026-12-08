@@ -33,11 +33,11 @@ Every future metropolitan operation is a separately governed **City Cell** under
 
 **Founder and Architect:** Alexander Romaskevich · **Signature:** RomaskevicH
 
-Related projects: [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) · [CRYPTO IMPERIAL Ecosystem](https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public).
+Related projects: [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) · [CRYPTO IMPERIAL Ecosystem](https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public).
 
 ## IMPERIAL Core ecosystem context
 
-<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"><img src="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/imperial-core-diamond-20261116.jpg" alt="IMPERIAL Core — approved diamond artwork" width="240"></a></p>
+<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/"><img src="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/imperial-core-diamond-20261116.jpg" alt="IMPERIAL Core — approved diamond artwork" width="240"></a></p>
 
 **Engineering with Evidence.**
 
@@ -50,7 +50,7 @@ Founder • Owner • CEO of IMPERIAL Core
 ## Official public websites · Alexander Romaskevich / RomaskevicH
 
 - **[Founder identity — Alexander Romaskevich](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/)** — multilingual personal website (language variants remain on the website).
-- **[IMPERIAL Core — ecosystem website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/)** — multilingual company/project presentation, architecture and verifiable engineering context.
+- **[IMPERIAL Core — ecosystem website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/)** — multilingual company/project presentation, architecture and verifiable engineering context.
 - **[IMPERIAL Core — corporate showcase](https://imperialcore.netlify.app/)** — founder and public repository overview.
 
 The two multilingual sites above are hosted on GitHub Pages, with 10 indexable language versions, sitemap files and per-language canonical/hreflang metadata. Search Console ownership and actual Google indexing must be verified separately.
@@ -69,7 +69,7 @@ The two multilingual sites above are hosted on GitHub Pages, with 10 indexable l
 
 | Project | Public status | Evidence scope |
 |---|---|---|
-| [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) | **SPECIFIED** | Parent AI-native engineering ecosystem. Public architecture and governance documentation. |
+| [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) | **SPECIFIED** | Parent AI-native engineering ecosystem. Public architecture and governance documentation. |
 | [VELION ⚡️](https://github.com/oromaskevic23-cmd/VELION-LLM-Public) | **TESTED** | Proposal gateway reference in open PR #1; mocked endpoints. Default branch is documentation. |
 | [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public) | **SPECIFIED** | Public AI Command Center architecture. Private Mission Desk PR and CI cannot be independently verified here. |
 | [CONSTRUCTOR AI](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI) | **TESTED** | Task Manager and planning/quarantine reference. Main has runnable code; the cited 68-test result is open PR #1. |
@@ -123,4 +123,4 @@ The architecture preserves HANTER, the federated Multi-Orchestrator Architecture
 
 ## Official IMPERIAL Core links
 
-[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
